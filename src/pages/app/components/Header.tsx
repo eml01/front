@@ -762,6 +762,14 @@ const Header: React.FC<Props> = ({ className }) => {
             <img className="logo-icon" src={process.env.PUBLIC_URL + '/shyfter-logo-min.svg'} alt="Shyfter" />
           )}
         </NavLink>
+        <Button
+              type="primary"
+              onClick={() => {
+                location.reload();
+              }}
+            >
+              REFRESH
+            </Button>
         {activeDepartment?.accountType !== 'RGPD' && hasFeature(features, FeatureSlug.SECTIONS) && !!sections?.length && (
           <Select
             placeholder={
