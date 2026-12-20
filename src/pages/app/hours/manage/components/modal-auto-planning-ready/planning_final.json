@@ -1,0 +1,1942 @@
+{
+  "suggested_planning": [
+    {
+      "day": "Monday",
+      "date": "2025-09-15",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "09:00",
+          "end_time": "15:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "15:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 156763,
+          "employee_name": "Nedelcu Tudor",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "11:00",
+          "end_time": "17:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "11:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            }
+          ],
+          "pause_minutes": 0
+        }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "date": "2025-09-16",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "15:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "12:00",
+          "end_time": "18:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "09:00",
+          "end_time": "15:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "07:00",
+          "end_time": "13:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "07:00",
+          "end_time": "13:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "15:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 156763,
+          "employee_name": "Nedelcu Tudor",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "17:00",
+          "end_time": "23:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            }
+          ],
+          "pause_minutes": 0
+        }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "date": "2025-09-17",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "11:00",
+          "end_time": "17:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "09:00",
+          "end_time": "15:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "18:00",
+          "end_time": "23:59",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "11:00",
+          "end_time": "17:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 156763,
+          "employee_name": "Nedelcu Tudor",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "07:00",
+          "end_time": "13:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            }
+          ],
+          "pause_minutes": 0
+        }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "date": "2025-09-18",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "09:00",
+          "end_time": "15:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "07:00",
+          "end_time": "13:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "12:00",
+          "end_time": "18:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 156763,
+          "employee_name": "Nedelcu Tudor",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "17:00",
+          "end_time": "23:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            }
+          ],
+          "pause_minutes": 0
+        }
+      ]
+    },
+    {
+      "day": "Friday",
+      "date": "2025-09-19",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "12:00",
+          "end_time": "18:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "12:00",
+          "end_time": "18:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "16:00",
+          "end_time": "22:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 156763,
+          "employee_name": "Nedelcu Tudor",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "11:00",
+          "end_time": "17:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "11:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            }
+          ],
+          "pause_minutes": 0
+        },
+        {
+          "employee_id": 213233,
+          "employee_name": "Muhammad Usman",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "15:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14944,
+              "skill_name": "Désinfection Fermeture"
+            },
+            {
+              "skill_id": 14954,
+              "skill_name": "Fermeture cuisine"
+            },
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            }
+          ],
+          "pause_minutes": 30
+        }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "date": "2025-09-20",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "16:00",
+          "end_time": "22:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "16:00",
+          "end_time": "22:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "09:00",
+          "end_time": "15:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "07:00",
+          "end_time": "13:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 101312,
+          "employee_name": "Nana Dufie",
+          "status": "AbsoluteYOU - Shiftleader Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "07:00",
+          "end_time": "13:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "16:00",
+          "end_time": "22:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            },
+            {
+              "skill_id": 23829,
+              "skill_name": "SAT"
+            }
+          ],
+          "pause_minutes": 0
+        },
+        {
+          "employee_id": 208759,
+          "employee_name": "Junaid Bashir",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "15:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            },
+            {
+              "skill_id": 23829,
+              "skill_name": "SAT"
+            }
+          ],
+          "pause_minutes": 30
+        }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "date": "2025-09-21",
+      "shifts": [
+        {
+          "employee_id": 42034,
+          "employee_name": "Sebastien de Messemaeker",
+          "status": "unknown",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45016,
+          "employee_name": "Gregory Pierrot",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45021,
+          "employee_name": "Gilda Salome",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 65188,
+          "employee_name": "Valérie de Messemaeker",
+          "status": "SHIFTLEADER",
+          "start_time": "09:00",
+          "end_time": "15:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 74018,
+          "employee_name": "Mathieu Lefebure",
+          "status": "SHIFTLEADER",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 101312,
+          "employee_name": "Nana Dufie",
+          "status": "AbsoluteYOU - Shiftleader Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 118026,
+          "employee_name": "Medi Karimi",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "17:00",
+          "end_time": "23:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 120248,
+          "employee_name": "Bimarsh Gurung",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "08:00",
+          "end_time": "14:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 155486,
+          "employee_name": "Sidar Büyük",
+          "status": "SHIFTLEADER",
+          "start_time": "15:00",
+          "end_time": "21:00",
+          "section": {
+            "id": 3902,
+            "name": "Production"
+          },
+          "skills": [
+            {
+              "skill_id": 15140,
+              "skill_name": "Cuisine"
+            },
+            {
+              "skill_id": 14835,
+              "skill_name": "Commercial"
+            },
+            {
+              "skill_id": 14836,
+              "skill_name": "Shift"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 45180,
+          "employee_name": "Nettoyage 1",
+          "status": "SCHOOL",
+          "start_time": "01:00",
+          "end_time": "10:00",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            }
+          ],
+          "pause_minutes": 30
+        },
+        {
+          "employee_id": 64197,
+          "employee_name": "Branden Kei Tachibana",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "17:00",
+          "end_time": "20:00",
+          "section": {
+            "id": 3904,
+            "name": "Prep"
+          },
+          "skills": [
+            {
+              "skill_id": 14961,
+              "skill_name": "Prep cuisine"
+            }
+          ],
+          "pause_minutes": 0
+        },
+        {
+          "employee_id": 230886,
+          "employee_name": "Nazary Njiku",
+          "status": "AbsoluteYOU - Etudiant",
+          "start_time": "20:00",
+          "end_time": "23:59",
+          "section": {
+            "id": 3903,
+            "name": "Nettoyage"
+          },
+          "skills": [
+            {
+              "skill_id": 19977,
+              "skill_name": "Nettoyage"
+            },
+            {
+              "skill_id": 32257,
+              "skill_name": "plonge"
+            },
+            {
+              "skill_id": 32258,
+              "skill_name": "Lobby/WC"
+            }
+          ],
+          "pause_minutes": 30
+        }
+      ]
+    }
+  ]
+}
