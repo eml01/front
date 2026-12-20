@@ -1,0 +1,136 @@
+/**
+ * Hardcoded feature slugs from accounting_features (new pricing).
+ * Use: hasFeature(features, FeatureSlug.DAY_VIEW)
+ */
+export const FeatureSlug = {
+  WEEK_VIEW: 'week-view',
+  SERVICE_VIEW: 'service-view',
+  DAY_VIEW: 'day-view',
+  MONTH_VIEW: 'month-view',
+  OPS_VIEW: 'ops-view',
+  LEGAL_CONSTRAINTS: 'legal-constraints',
+  SCHEDULE: 'schedule',
+  SCHEDULE_DUPLICATION: 'schedule-duplication',
+  SCHEDULE_PRINT: 'schedule-print',
+  AI_REPLACEMENT: 'ai-replacement',
+  AI_AUTO_PLANNING: 'ai-auto-schedule',
+  SCHEDULE_MODELS: 'schedule-models',
+  POINT_OF_SALE: 'point-of-sale',
+  SKILLS: 'skills',
+  CHANGE_REQUESTS: 'change-requests',
+  AVAILABILITIES: 'availabilities',
+  LEAVE_REQUESTS: 'leave-requests',
+  NOTIFICATIONS: 'notifications',
+  SHIFT_SWAP: 'shift-swap',
+  SECTIONS: 'sections',
+  TASKS: 'tasks',
+  CHECKLIST: 'checklist',
+  AI_SHYFTIE: 'ai-shyftie',
+  CLOCKING: 'clocking',
+  CLOCKING_VALIDATION: 'clocking-validation',
+  AUTO_BREAKS: 'auto-breaks',
+  CLOCKING_POS: 'clocking-pos',
+  CLOCKING_MOBILE: 'clocking-mobile',
+  CLOCKING_PICTURE: 'clocking-picture',
+  CLOCKING_GEOLOCATION: 'clocking-geolocation',
+  CLOCKING_RULES: 'clocking-rules',
+  DASHBOARD: 'dashboard',
+  PERFORMANCE: 'performance',
+  TEAMS: 'teams',
+  CONTRACTS_DOCUMENTS: 'contracts-documents',
+  TEMPLATES: 'templates',
+  SIGNATURES: 'signatures',
+  SHYFTER_DRIVE: 'shyfter-drive',
+  USER_STATISTICS: 'user-statistics',
+  CUSTOM_FIELDS: 'custom-fields',
+  TIMESHEETS_REPORTS: 'timesheets-reports',
+  EXTRA_HOURS: 'extra-hours',
+  LEAVE_REPORTS: 'leave-reports',
+  EXPORTS: 'exports',
+  PAY_REPORTS: 'pay-reports',
+  CUSTOM_PAY_RULES: 'custom-pay-rules',
+  PAY_SYNC: 'pay-sync',
+  ATTENDENCE_SHEETS: 'attendence-sheets',
+  ACTIVITY_REPORTS: 'activity-reports',
+  CUSTOM_REPORTS: 'custom-reports',
+  AI_REPORTS: 'ai-reports',
+  ATTRIBUTES: 'attributes',
+  DIMONA: 'dimona',
+  DAILY_DIMONA: 'daily-dimona',
+  CHECK_IN_OUT: 'check-in-out-at-work',
+  FLEXER: 'flexer',
+  GROWZER: 'growzer',
+  ODOO: 'odoo',
+  POPINA: 'popina',
+  GRAINZ: 'grainz',
+  IZIPASS: 'izipass',
+  ZELTY: 'zelty',
+  DVORE: 'dvore',
+  CLYO: 'clyo',
+  LIGHTSPEED: 'lightspeed-mail',
+  CLYO_MAIL: 'clyo-mail',
+  ABSOLUTE_YOU: 'absolute-you',
+  UPDATE_PRO: 'update-pro',
+  NOWJOBS: 'nowjobs',
+  RANDSTAD: 'randstad',
+  TEMPOTEAM: 'tempoteam',
+  RESTOMAX: 'restomax',
+  TALAN: 'talan',
+  ROSALY: 'rosaly',
+  API: 'api',
+  SSA: 'ssa',
+  MGT: 'mgt',
+  ONBOARDING: 'onboarding',
+  FAQ: 'faq',
+  TRAININGS: 'trainings',
+  SUPPORT_CHAT: 'support-chat',
+  SUPPORT_EMAIL: 'support-email',
+  SUPPORT_PHONE: 'support-phone',
+  DEDICATED_CS: 'dedicated-cs',
+  EXTRA_USERS: 'extra-users',
+  SMART_ANALYTICS: 'smart-analytics',
+  DPAE: 'dpae',
+  SHYFTER_TALK: 'shyfter-talk',
+  RECRUITMENT: 'recruitment',
+  ATTENTIA_SYNC: 'attentia-sync',
+  ACERTA_SYNC: 'acerta-sync',
+  EASY_PAY_SYNC: 'easy-pay-sync',
+  EBLOX_SYNC: 'eblox-sync',
+  MCP_CLAUDE: 'mcp-claude',
+  MCP_OPENAI: 'mcp-openai',
+} as const;
+
+export type FeatureSlugValue = typeof FeatureSlug[keyof typeof FeatureSlug];
+
+/**
+ * Feature groups from accounting_features table.
+ * Use: hasGroup(features, FeatureGroup.REPORTS)
+ */
+export const FeatureGroup = {
+  PLANNING: 'schedules',
+  CLOCKING: 'clockings',
+  GENERAL: 'general',
+  TEAMS: 'teams',
+  REPORTS: 'reports',
+  BOOSTERS: 'boosters',
+  INTEGRATIONS: 'integrations',
+  SUPPORT: 'support',
+  USERS: 'users',
+} as const;
+
+export type FeatureGroupValue = typeof FeatureGroup[keyof typeof FeatureGroup];
+
+/**
+ * Pack slugs from accounting_packs table.
+ * Use: hasPack(featuresContext, PackSlug.OUTSOURCE)
+ */
+export const PackSlug = {
+  CLOCKINGS: 'clockings',
+  BASIC: 'basic',
+  STANDARD: 'standard',
+  PRO: 'pro',
+  CUSTOM: 'custom',
+  OUTSOURCE: 'outsource',
+} as const;
+
+export type PackSlugValue = typeof PackSlug[keyof typeof PackSlug];

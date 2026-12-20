@@ -1,0 +1,17 @@
+declare module 'react-avatar-editor';
+declare module 'react-leaflet-markercluster';
+declare module 'react-calendar-heatmap';
+declare module 'randomcolor';
+declare module 'react-qr-code';
+declare module 'save-svg-as-png';
+declare module 'react-mapbox-gl-leaflet';
+declare module 'classnames';
+declare module 'react-window';
+declare module 'react-gtm-module';
+declare module 'rc-year-calendar';
+declare module 'react-signature-pad-wrapper';
+declare module 'html-to-draftjs';
+declare module 'draftjs-to-html';
+declare module 'react-load-script';
+declare module 'draftjs-conductor';
+declare module 'react-height';

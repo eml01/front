@@ -1,0 +1,27 @@
+body {
+  position: relative;
+  margin: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #273140;
+  font-size: 12px;
+  width: auto !important;
+  letter-spacing: -0.3px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+button {
+  border: none;
+  background: none;
+  outline:none; 
+  cursor: pointer;
+}
+
+*:selection {
+  color: default !important;
+}

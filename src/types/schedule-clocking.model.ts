@@ -1,0 +1,91 @@
+export interface IScheduleClocking {
+  account_id: number;
+  active: number;
+  alert_pause: number;
+  attribute: null;
+  autopause: number;
+  bodyField: null;
+  breaks: IScheduleClockingBreak[];
+  clocked_out_at: null;
+  clockin_type: null;
+  comment: null;
+  created_at: string;
+  deleted_at: null;
+  department_id: number;
+  dimona_period: null;
+  end_latitude: string;
+  end_longitude: string;
+  enddate: string;
+  extended: number;
+  freeshift_approved: number;
+  homeworking: number;
+  hr_code_id: null;
+  id: number;
+  max_time_in_row_alert: number;
+  max_time_in_row_overtime: number;
+  min_rest_time_alert: number;
+  min_rest_time_overtime: number;
+  onss_dimona_id: null;
+  optimistic_id: null;
+  origin: string | null;
+  origin_clock_out: string | null;
+  pause_alert: number;
+  pause_overtime: number;
+  piclog: null;
+  ressource_record_id: number;
+  scan_in_code: null;
+  scan_in_resource_id: null;
+  scan_in_resource_type: null;
+  scan_out_code: null;
+  scan_out_resource_id: null;
+  scan_out_resource_type: null;
+  scan_type: string | null;
+  section: string | null;
+  server_enddate: string;
+  server_startdate: string;
+  shyft_id: number;
+  skill: string | null;
+  start_latitude: string;
+  start_longitude: string;
+  startdate: string;
+  tasks: IScheduleClockingTask[];
+  totalPausesDuration: number;
+  updated_at: string;
+  validated: null;
+  shyft?: any | null;
+}
+
+export interface IScheduleClockingBreak {
+  autopause: number;
+  clockin_id: number;
+  created_at: string;
+  deleted_at: string | null;
+  end_latitude: string | null;
+  end_longitude: string | null;
+  enddate: string;
+  enddate_server: string;
+  id: number;
+  paid: number | null;
+  shyft_id: number;
+  start_latitude: string | null;
+  start_longitude: string | null;
+  startdate: string;
+  startdate_server: string;
+  updated_at: string;
+}
+
+export interface IScheduleClockingTask {
+  clockin_id: number;
+  edited: number;
+  end_latitude: string | null;
+  end_longitude: string | null;
+  enddate: string;
+  enddate_server: string;
+  id: number;
+  shift_id: number;
+  start_latitude: string | null;
+  start_longitude: string | null;
+  startdate: string;
+  startdate_server: string;
+  task_id: number;
+}

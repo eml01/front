@@ -1,0 +1,37 @@
+[
+  {
+    "id": "124",
+    "name": "Admin",
+    "background": "#9097e9",
+    "hourlyRate": 30,
+    "index": 0
+  },
+  {
+    "id": "125",
+    "name": "Employé",
+    "background": "#efefef",
+    "hourlyRate": 15,
+    "index": 1
+  },
+  {
+    "id": "126",
+    "name": "Etudiant",
+    "background": "#fefefe",
+    "hourlyRate": 9,
+    "index": 2
+  },
+  {
+    "id": "343",
+    "name": "Interim",
+    "background": "#ffcccc",
+    "hourlyRate": 11,
+    "index": 3
+  },
+  {
+    "id": "312",
+    "name": "Ouvrier",
+    "background": "#f7e4a9",
+    "hourlyRate": 15,
+    "index": 4
+  }
+]
